@@ -1,0 +1,5 @@
+{
+  "name": "Forja",
+  "native_sources": ["native.c"],
+  "link": ["pthread"]
+}

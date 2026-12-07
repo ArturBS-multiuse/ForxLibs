@@ -13,6 +13,7 @@ frx install math os curl
 | `math` | Integer and floating-point math | [math/README.md](math/README.md) |
 | `os` | Environment, time, processes, paths | [os/README.md](os/README.md) |
 | `curl` | HTTP and HTTPS client over libcurl | [curl/README.md](curl/README.md) |
+| `Forja` | Synchronous low-level HTTP engine with strict Hard Modelling | [Forja/README.md](Forja/README.md) |
 
 ## Layout of a module
 
