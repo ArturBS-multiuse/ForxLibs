@@ -1,0 +1,5 @@
+{
+  "name": "Anvil",
+  "native_sources": ["native.c"],
+  "link": ["pthread"]
+}
