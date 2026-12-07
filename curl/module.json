@@ -1,0 +1,1 @@
+{"name":"curl","native_sources":["native.c"],"link":["curl"]}
